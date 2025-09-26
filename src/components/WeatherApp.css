@@ -1,0 +1,107 @@
+.weather-app {
+  background-size: cover;
+  background-position: center;
+  transition: background 0.5s ease-in-out;
+}
+
+.weather-clear {
+  background: linear-gradient(180deg, #4facfe 0%, #00f2fe 100%);
+}
+
+.weather-cloudy {
+  background: linear-gradient(180deg, #757f9a 0%, #d7dde8 100%);
+}
+
+.weather-rain {
+  background: linear-gradient(180deg, #667db6 0%, #0082c8 50%, #00c6fb 100%);
+}
+
+.weather-snow {
+  background: linear-gradient(180deg, #e6dada 0%, #274046 100%);
+}
+
+.weather-storm {
+  background: linear-gradient(180deg, #141e30 0%, #243b55 100%);
+}
+
+.forecast-scroll {
+  scrollbar-width: none;
+}/* Backgrounds with overlay for better readability */
+.weather-app {
+  background-size: cover;
+  background-position: center;
+  transition: background 0.5s ease-in-out;
+  position: relative;
+  color: white;
+}
+
+.weather-app::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35); /* dark overlay for readability */
+  z-index: 0;
+}
+
+.card {
+  position: relative;
+  z-index: 1; /* keep weather data above overlay */
+}
+
+/* Weather backgrounds */
+.weather-clear {
+  background: linear-gradient(180deg, #4facfe 0%, #00f2fe 100%);
+}
+
+.weather-cloudy {
+  background: linear-gradient(180deg, #606c88 0%, #3f4c6b 100%);
+}
+
+.weather-rain {
+  background: linear-gradient(180deg, #373b44 0%, #4286f4 100%);
+}
+
+.weather-snow {
+  background: linear-gradient(180deg, #e6e9f0 0%, #eef1f5 100%);
+  color: #222; /* darker text for snow background */
+}
+
+.weather-storm {
+  background: linear-gradient(180deg, #0f2027 0%, #203a43 50%, #2c5364 100%);
+}
+
+/* Forecast scroll */
+.forecast-scroll {
+  scrollbar-width: none;
+}
+
+.forecast-card {
+  background: rgba(0, 0, 0, 0.5); /* darker card for clarity */
+  color: white;
+  min-width: 90px;
+  border-radius: 15px;
+  transition: transform 0.2s ease-in-out;
+}
+
+.forecast-card:hover {
+  transform: scale(1.05);
+  background: rgba(0, 0, 0, 0.7);
+}
+
+/* Text adjustments */
+h1.display-1 {
+  font-size: 4.5rem;
+}
+
+.lead {
+  font-size: 1.2rem;
+  font-weight: 400;
+  opacity: 0.9;
+}
+
+
+.forecast-card {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  min-width: 90px;
+}
